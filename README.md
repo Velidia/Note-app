@@ -1,5 +1,5 @@
-> **Project ini berganti nama menjadi ZeroNote.** Update selanjutnya ada di repo ZeroNote (https://github.com/Velidia/ZeroNote).
-> **Build/APK pindah ke ZeroNote.** APK ZeroNote 1.0 bisa diunduh di [releases ZeroNote](https://github.com/Velidia/ZeroNote/releases/tag/v1.0).
+> **This project has been renamed to ZeroNote.** Further updates are in the ZeroNote repo (https://github.com/Velidia/ZeroNote).
+> **The build/APK has moved to ZeroNote.** Download the ZeroNote 1.0 APK from [ZeroNote releases](https://github.com/Velidia/ZeroNote/releases/tag/v1.0).
 
 # Notes Keep Local
 
