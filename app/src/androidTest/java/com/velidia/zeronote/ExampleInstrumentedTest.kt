@@ -1,4 +1,4 @@
-package com.example
+package com.velidia.zeronote
 
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
@@ -11,6 +11,6 @@ class ExampleInstrumentedTest {
   @Test
   fun useAppContext() {
     val appContext = InstrumentationRegistry.getInstrumentation().targetContext
-    assertEquals("com.aistudio.keepnoteslocal.fsqzpb", appContext.packageName)
+    assertEquals("com.velidia.zeronote", appContext.packageName)
   }
 }

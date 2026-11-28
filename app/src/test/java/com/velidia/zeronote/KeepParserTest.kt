@@ -1,7 +1,7 @@
-package com.example
+package com.velidia.zeronote
 
-import com.example.data.Note
-import com.example.util.KeepParser
+import com.velidia.zeronote.data.Note
+import com.velidia.zeronote.util.KeepParser
 import com.squareup.moshi.Moshi
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse

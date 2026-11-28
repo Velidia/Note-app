@@ -1,4 +1,4 @@
-package com.example
+package com.velidia.zeronote
 
 import android.net.Uri
 import android.os.Bundle
@@ -12,6 +12,7 @@ import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.animation.*
 import androidx.compose.animation.core.*
 import androidx.compose.foundation.ExperimentalFoundationApi
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.pager.HorizontalPager
 import androidx.compose.foundation.pager.rememberPagerState
@@ -42,6 +43,7 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.ImeAction
@@ -53,13 +55,13 @@ import androidx.compose.ui.window.Dialog
 import androidx.compose.ui.window.DialogProperties
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
-import com.example.data.Note
-import com.example.data.ChecklistItem
-import com.example.ui.theme.MyApplicationTheme
-import com.example.ui.theme.*
-import com.example.util.KeepParser
-import com.example.viewmodel.NoteEditorState
-import com.example.viewmodel.NoteViewModel
+import com.velidia.zeronote.data.Note
+import com.velidia.zeronote.data.ChecklistItem
+import com.velidia.zeronote.ui.theme.MyApplicationTheme
+import com.velidia.zeronote.ui.theme.*
+import com.velidia.zeronote.util.KeepParser
+import com.velidia.zeronote.viewmodel.NoteEditorState
+import com.velidia.zeronote.viewmodel.NoteViewModel
 import kotlinx.coroutines.launch
 import coil.compose.AsyncImage
 import androidx.compose.ui.layout.ContentScale
@@ -195,15 +197,21 @@ fun MainNotesApp(viewModel: NoteViewModel = viewModel()) {
                         .padding(horizontal = 24.dp, vertical = 32.dp)
                 ) {
                     Column {
-                        Icon(
-                            imageVector = Icons.Default.Edit,
-                            contentDescription = "App Logo",
-                            tint = if (LocalDarkTheme.current) Color.White else PrimaryPurple,
-                            modifier = Modifier.size(36.dp)
-                        )
+                        Box(
+                            contentAlignment = Alignment.Center,
+                            modifier = Modifier
+                                .size(44.dp)
+                                .background(PrimaryPurple, RoundedCornerShape(12.dp))
+                        ) {
+                            Image(
+                                painter = painterResource(R.drawable.ic_zeronote_mark),
+                                contentDescription = null,
+                                modifier = Modifier.size(26.dp)
+                            )
+                        }
                         Spacer(modifier = Modifier.height(12.dp))
                         Text(
-                            text = "Keep Notes Lite",
+                            text = "ZeroNote",
                             fontSize = 18.sp,
                             fontWeight = FontWeight.Bold,
                             color = if (LocalDarkTheme.current) Color.White else TextPrimary
@@ -621,7 +629,7 @@ fun KeepImporttBanner(
                 ) {
                     Icon(
                         imageVector = Icons.Default.CheckCircle,
-                        contentDescription = "Cloud integration",
+                        contentDescription = null,
                         tint = PrimaryPurple
                     )
                 }
@@ -644,7 +652,7 @@ fun KeepImporttBanner(
             }
             Icon(
                 imageVector = Icons.Default.ArrowForward,
-                contentDescription = "Pin",
+                contentDescription = null,
                 tint = textAndIconTint,
                 modifier = Modifier.size(20.dp)
             )

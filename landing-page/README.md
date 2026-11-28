@@ -1,6 +1,6 @@
-# Notes Keep Local — Landing Page
+# ZeroNote — Landing Page
 
-Static, dependency-free product landing page for Notes Keep Local.
+Static, dependency-free product landing page for ZeroNote.
 
 ## Preview locally
 

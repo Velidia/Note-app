@@ -1,4 +1,4 @@
-package com.example.ui.theme
+package com.velidia.zeronote.ui.theme
 
 import android.os.Build
 import androidx.compose.foundation.isSystemInDarkTheme

@@ -22,6 +22,6 @@ dependencyResolutionManagement {
   }
 }
 
-rootProject.name = "Notes Keep Local"
+rootProject.name = "ZeroNote"
 
 include(":app")

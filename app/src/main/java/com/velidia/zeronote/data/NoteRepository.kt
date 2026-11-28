@@ -1,4 +1,4 @@
-package com.example.data
+package com.velidia.zeronote.data
 
 import java.io.File
 import java.security.MessageDigest

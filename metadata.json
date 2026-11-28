@@ -1,6 +1,6 @@
 {
-  "name": "Notes Keep Local",
-  "version": "2.0",
+  "name": "ZeroNote",
+  "version": "1.0",
   "description": "A clean, minimalist local notes application with Google Keep import and local ZIP backup.",
   "requestFramePermissions": [],
   "majorCapabilities": []

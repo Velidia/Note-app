@@ -1,7 +1,7 @@
-package com.example
+package com.velidia.zeronote
 
-import com.example.data.ChecklistItem
-import com.example.data.Note
+import com.velidia.zeronote.data.ChecklistItem
+import com.velidia.zeronote.data.Note
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue

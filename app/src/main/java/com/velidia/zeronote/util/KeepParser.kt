@@ -1,8 +1,8 @@
-package com.example.util
+package com.velidia.zeronote.util
 
 import android.content.Context
-import com.example.data.ChecklistItem
-import com.example.data.Note
+import com.velidia.zeronote.data.ChecklistItem
+import com.velidia.zeronote.data.Note
 import com.squareup.moshi.Moshi
 import java.io.ByteArrayOutputStream
 import java.io.File

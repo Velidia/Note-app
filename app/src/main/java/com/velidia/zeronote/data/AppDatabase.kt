@@ -1,4 +1,4 @@
-package com.example.data
+package com.velidia.zeronote.data
 
 import android.content.Context
 import androidx.room.Database

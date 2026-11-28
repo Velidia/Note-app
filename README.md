@@ -1,6 +1,8 @@
-# Notes Keep Local
+# ZeroNote
 
-A modern, native Android notes application built using **Kotlin** and **Jetpack Compose**. This app provides a fully local, privacy-first note-taking experience with an architecture specifically designed to replicate and match Google Keep's rich data structures.
+Formerly **Note-app**.
+
+ZeroNote is a local-first notes app for Android, built with **Kotlin** and **Jetpack Compose**. Text notes, checklists, pinned and archived items, per-note colors, image attachments, Google Keep import and ZIP backup all live in a Room database on the device — no account, no subscription, no hidden sync.
 
 ---
 
@@ -26,7 +28,7 @@ A modern, native Android notes application built using **Kotlin** and **Jetpack 
 * **Image Loading:** Coil Compose
 * **Target SDK:** 36 (Android 16)
 * **Min SDK:** 24 (Android 7.0)
-* **Version:** 2.0.1
+* **Version:** 1.0
 
 ---
 
@@ -39,13 +41,13 @@ A modern, native Android notes application built using **Kotlin** and **Jetpack 
 
 1. **Clone the Repository:**
    ```bash
-   git clone https://github.com/Velidia/Note-app.git
-   cd Note-app
+   git clone https://github.com/Velidia/ZeroNote.git
+   cd ZeroNote
    ```
 
 2. **Open in Android Studio:**
    - Launch Android Studio.
-   - Choose **Open** and select the cloned `Note-app` directory.
+   - Choose **Open** and select the cloned `ZeroNote` directory.
 
 3. **Sync & Run:**
    - Wait for Gradle to finish syncing.

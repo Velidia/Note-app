@@ -1,4 +1,4 @@
-package com.example.viewmodel
+package com.velidia.zeronote.viewmodel
 
 import android.app.Application
 import android.content.Context
@@ -6,10 +6,10 @@ import android.net.Uri
 import android.webkit.MimeTypeMap
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
-import com.example.data.AppDatabase
-import com.example.data.Note
-import com.example.data.NoteRepository
-import com.example.util.KeepParser
+import com.velidia.zeronote.data.AppDatabase
+import com.velidia.zeronote.data.Note
+import com.velidia.zeronote.data.NoteRepository
+import com.velidia.zeronote.util.KeepParser
 import java.io.File
 import java.io.InputStream
 import kotlinx.coroutines.Dispatchers
